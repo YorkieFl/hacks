@@ -1,5 +1,9 @@
 # hacks
-A compilation of small scripts to do things i've needed
+A compilation of small scripts to do things i've needed over the years
+
+Mainly MSP related and mostly PowerShell
 
 
-I'll try to make them named so they can easily be discerned what they do 
+Named after each script to hopefully help understand what they do.
+
+
